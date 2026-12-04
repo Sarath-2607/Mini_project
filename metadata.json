@@ -1,0 +1,6 @@
+{
+  "name": "Mini Project",
+  "description": "Clinical cataract screening and anterior segment lens opacity analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
